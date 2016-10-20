@@ -10,3 +10,5 @@ To get this running locally run...
 
 
 Then point your browser at the specified URL.
+
+You can also run on appscale (using either Docker or Vagrant). Tutorial can be found here https://github.com/jplambert/test-analytics-on-appscale
